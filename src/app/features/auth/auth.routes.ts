@@ -1,10 +1,10 @@
 import { Route, Routes } from "@angular/router";
 import { AuthLayoutComponent } from "./auth-layout/auth-layout";
-import { LoginComponent } from "./login/login";
-import { RegisterComponent } from "./register/register";
-import { ForgotPasswordComponent } from "./forgot-password/forgot-password";
-import { VerifyOtpComponent } from "./verify-otp/verify-otp";
-import { NewPasswordComponent } from "./new-password/new-password";
+import { LoginComponent } from "./Pages/login/login";
+import { RegisterComponent } from "./Pages/register/register";
+import { ForgotPasswordComponent } from "./Pages/forgot-password/forgot-password";
+import { VerifyOtpComponent } from "./Pages/verify-otp/verify-otp";
+import { NewPasswordComponent } from "./Pages/new-password/new-password";
 
 // export const AUTH_ROUTES:Routes=[
 //     {

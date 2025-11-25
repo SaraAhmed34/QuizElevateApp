@@ -1,0 +1,38 @@
+.register-header{
+
+}
+
+.btn-brand {
+  height: 46px;
+  background: var(--brand-primary);
+  color: #fff;
+}
+.btn-brand:hover {
+  background: #0f4ad1;
+  color: #fff;
+}
+
+.form-control {
+  height: 46px;
+}
+
+.phone-input{
+  display: flex;
+  align-items: center;
+  border: 1px solid #ced4da;
+   padding: 6px 12px;
+  
+ 
+  gap: 6px;
+}
+.flag {
+  width: 22px;
+  height: 16px;
+  object-fit: cover;
+}
+
+input[type="tel"] {
+  border: none;
+  outline: none;
+  width: 120px;
+}
