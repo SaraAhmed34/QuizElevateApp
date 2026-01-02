@@ -1,9 +1,11 @@
-<div class="auth-wrapper">
-  <div class="auth-left">
-    <app-auth-side-panel></app-auth-side-panel>
-  </div>
+<div class="container-fluid">
+  <div class="row min-vh-100">
+    <div class="col-12 col-lg-5 d-flex align-items-center justify-content-center p-4 bg-light panel">
+      <app-auth-side-panel></app-auth-side-panel>
+    </div>
 
-  <div class="auth-right">
-   <router-outlet></router-outlet>
+    <div class="col-12 col-lg-7 d-flex align-items-center justify-content-center p-4">
+      <router-outlet></router-outlet>
+    </div>
   </div>
 </div>

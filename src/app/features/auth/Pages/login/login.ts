@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-login',
-  standalone: true,   
-  imports: [],  // لو محتاجة RouterOutlet أو أي كومبوننت تاني حطيهم هنا
+  standalone: true,
+  imports: [CommonModule, RouterLink],
   templateUrl: './login.html',
   styleUrls: ['./login.scss']  // ⚠️ صححت من styleUrl لـ styleUrls
 })

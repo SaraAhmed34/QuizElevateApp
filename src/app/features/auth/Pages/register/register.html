@@ -1,0 +1,58 @@
+<div class="register container py-4">
+    <div class="mx-auto" style="max-width:452px">
+        <h2 class="register-header font-inter fw-bold  text-dark-900 ">Create Account</h2>
+        <form>
+            <div class="d-flex gap-3 mb-3">
+                <div>
+                    <label for="FName" class="form-label">First name</label>
+                <input type="text" id="FName" class="form-control rounded-0" placeholder="Ahmed">
+                </div>
+                <div>
+                    <label for="LName" class="form-label">Last name</label>
+                <input type="text" id="LName" class="form-control rounded-0" placeholder="Abdullah">
+                </div>
+            </div>
+            <div>
+                <label for="username" class="form-label">username</label>
+                <input type="text" id="username" class="form-control rounded-0" placeholder="user123">
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input id="email" type="email" class="form-control rounded-0" placeholder="user@example.com">
+            </div>
+            <div>
+                <label for="phone" class="form-label">Phone</label>
+                <div class="phone-input">
+                    <img src="assets/icons/EGP.png" alt="Egypt flag" class="flag">
+                    <span class="country-code">EG (+20)</span>
+                    <input type="tel" placeholder="1012345678" >
+                </div>
+            </div>
+            <div class="mb-2">
+                <label for="password" class="form-label">Password</label>
+                <div class="position-relative">
+                    <input id="password" type="password" class="form-control rounded-0" placeholder="********">
+                    <button type="button"
+                        class="btn btn-link position-absolute top-50 end-0 translate-middle-y pe-3 py-0 d-none">
+                        <span class="visually-hidden">toggle visibility</span>
+                    </button>
+                </div>
+            </div>
+             <div class="mb-2">
+                <label for="Confirmpassword" class="form-label">Confirm Password</label>
+                <div class="position-relative">
+                    <input id="Confirmpassword" type="password" class="form-control rounded-0" placeholder="********">
+                    <button type="button"
+                        class="btn btn-link position-absolute top-50 end-0 translate-middle-y pe-3 py-0 d-none">
+                        <span class="visually-hidden">toggle visibility</span>
+                    </button>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-brand w-100  mb-3 rounded-0">Create Account</button>
+            <p class="text-center text-secondary font-geist-mono">
+                Already have an account? 
+                <a routerLink="/auth/login" class="text-brand text-decoration-none">Login</a>
+            </p>
+        </form>
+    </div>
+</div>

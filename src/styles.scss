@@ -1,1 +1,16 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global variables and utilities */
+
+:root {
+  --brand-primary: #155DFC;
+  --brand-dark: #1F2937;
+}
+
+/* Color utilities */
+.text-brand { color: var(--brand-primary) !important; }
+.bg-brand { background-color: var(--brand-primary) !important; }
+.text-dark-900 { color: var(--brand-dark) !important; }
+
+/* Font utilities */
+.font-inter { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans"; }
+.font-geist-mono { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
